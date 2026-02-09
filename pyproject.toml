@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "iflow-mcp_laurentvv-crawl4ai-mcp"
+version = "0.1.0"
+description = "A powerful web crawling tool that integrates with AI assistants via the MCP (Machine Conversation Protocol)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "laurentvv", email = "laurentvv@example.com"}
+]
+keywords = ["mcp", "crawler", "web", "ai"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+    "mcp>=0.3.0",
+    "anyio>=3.7.1",
+    "click>=8.1.7",
+    "starlette>=0.28.0",
+    "uvicorn>=0.23.2",
+    "crawl4ai>=0.5.0",
+    "httpx>=0.24.1",
+    "lxml>=4.9.3",
+    "playwright>=1.41.0",
+]
+
+[project.scripts]
+iflow_mcp_laurentvv_crawl4ai_mcp = "crawl_mcp:main"
+
+[project.urls]
+Homepage = "https://github.com/laurentvv/crawl4ai-mcp"
+Repository = "https://github.com/laurentvv/crawl4ai-mcp"
+Issues = "https://github.com/laurentvv/crawl4ai-mcp/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]

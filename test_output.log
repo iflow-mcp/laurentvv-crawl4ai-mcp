@@ -1,0 +1,8 @@
+2026-02-09 17:44:43,679 - INFO - 🚀 启动MCP服务器: /app/auto-mcp-upload/.venv/bin/python3 -m iflow_mcp_laurentvv_crawl4ai_mcp
+2026-02-09 17:44:45,683 - ERROR - ❌ 服务器启动失败: /app/auto-mcp-upload/.venv/bin/python3: No module named iflow_mcp_laurentvv_crawl4ai_mcp
+
+2026-02-09 17:44:45,683 - ERROR - ❌ 清理资源时发生错误: 
+
+🔄 开始测试...
+
+❌ 测试失败！请检查服务器配置和构建
